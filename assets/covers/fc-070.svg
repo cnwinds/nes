@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="魂斗罗2 欧版 封面">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="hsl(42, 88%, 56%)"/>
+      <stop offset="100%" stop-color="hsl(100, 84%, 28%)"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+  <rect x="24" y="24" width="592" height="312" rx="20" fill="rgba(0,0,0,0.28)" stroke="rgba(255,255,255,0.42)"/>
+
+  <text x="46" y="82" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20" fill="rgba(255,255,255,0.94)">FC ONLINE ARCADE</text>
+  <text x="46" y="132" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="39" font-weight="700" fill="#ffffff">魂斗罗2 欧版</text>
+  <text x="46" y="174" font-family="'Bebas Neue','Arial',sans-serif" font-size="31" letter-spacing="1" fill="rgba(255,255,255,0.95)">Probotector 2</text>
+
+  <rect x="46" y="208" width="250" height="44" rx="10" fill="rgba(255,255,255,0.9)"/>
+  <text x="58" y="237" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="700" fill="#092232">射击</text>
+
+  <text x="46" y="302" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20" fill="rgba(255,255,255,0.92)">Probotector 2.nes</text>
+  <text x="590" y="316" text-anchor="end" font-family="'Bebas Neue','Arial',sans-serif" font-size="35" fill="rgba(255,255,255,0.9)">fc-070</text>
+</svg>

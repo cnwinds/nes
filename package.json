@@ -1,0 +1,20 @@
+{
+  "name": "nes",
+  "version": "1.0.0",
+  "description": "一个可在浏览器直接运行的 FC（红白机）在线游戏厅原型，支持从 `roms/` 目录自动同步游戏数据与封面，提供分类、搜索与弹窗游玩。",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "jsnes": "^1.2.1",
+    "pngjs": "^7.0.0"
+  }
+}
