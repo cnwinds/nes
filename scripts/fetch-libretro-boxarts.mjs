@@ -10,9 +10,13 @@ const REQUEST_TIMEOUT_MS = 10000;
 const RETRIES = 2;
 const REGION_SUFFIXES = [' (USA)', ' (Japan)', ' (Europe)', ' (World)'];
 const ALIAS_MAP = {
+  'Crash Boys.nes': ['Crash n the Boys Street Challenge', "Crash 'n the Boys - Street Challenge"],
   'EarthBound Zero.nes': ['Earth Bound', 'EarthBound Beginnings', 'Mother'],
+  'Gun Smoke.nes': ['Gun.Smoke'],
+  'Mario Yoshi.nes': ['Yoshi', 'Mario & Yoshi'],
   'Probotector 2.nes': ['Probotector II - Return of the Evil Forces', 'Super C', 'Contra II'],
   'RC Pro-Am.nes': ['R.C. Pro-Am'],
+  'Street Fighter V Turbo.nes': ['Street Fighter 5 Turbo', 'Street Fighter V'],
   'TMNT.nes': ['Teenage Mutant Ninja Turtles'],
 };
 

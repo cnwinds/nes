@@ -358,6 +358,21 @@ export const GAMES = [
     "mapperSupported": true
   },
   {
+    "id": "fc-096",
+    "nameZh": "Crash Boys",
+    "nameEn": "Crash Boys",
+    "year": 1992,
+    "category": "体育",
+    "rating": 9.3,
+    "romFile": "Crash Boys.nes",
+    "coverFile": "fc-096.svg",
+    "sourceRom": "crash-boys",
+    "sourceRomLabel": "Crash Boys",
+    "mapper": 4,
+    "mapperName": "MMC3",
+    "mapperSupported": true
+  },
+  {
     "id": "fc-024",
     "nameZh": "水晶战争",
     "nameEn": "Crystalis",
@@ -568,6 +583,21 @@ export const GAMES = [
     "mapperSupported": true
   },
   {
+    "id": "fc-097",
+    "nameZh": "荒野大镖客",
+    "nameEn": "Gun Smoke",
+    "year": 1988,
+    "category": "射击",
+    "rating": 8.4,
+    "romFile": "Gun Smoke.nes",
+    "coverFile": "fc-097.svg",
+    "sourceRom": "gun-smoke",
+    "sourceRomLabel": "Gun Smoke",
+    "mapper": 2,
+    "mapperName": "UNROM",
+    "mapperSupported": true
+  },
+  {
     "id": "fc-038",
     "nameZh": "铁锤小子",
     "nameEn": "Hammerin Harry",
@@ -683,6 +713,21 @@ export const GAMES = [
     "coverFile": "fc-045.svg",
     "sourceRom": "kickle-cubicle",
     "sourceRomLabel": "Kickle Cubicle",
+    "mapper": 4,
+    "mapperName": "MMC3",
+    "mapperSupported": true
+  },
+  {
+    "id": "fc-098",
+    "nameZh": "拳皇99",
+    "nameEn": "King of Fighters 99",
+    "year": 1999,
+    "category": "格斗",
+    "rating": 7.1,
+    "romFile": "King of Fighters 99.nes",
+    "coverFile": "fc-098.svg",
+    "sourceRom": "king-of-fighters-99",
+    "sourceRomLabel": "King of Fighters 99",
     "mapper": 4,
     "mapperName": "MMC3",
     "mapperSupported": true
@@ -820,6 +865,21 @@ export const GAMES = [
     "sourceRomLabel": "Marble Madness",
     "mapper": 7,
     "mapperName": "AOROM",
+    "mapperSupported": true
+  },
+  {
+    "id": "fc-099",
+    "nameZh": "马里奥与耀西",
+    "nameEn": "Mario Yoshi",
+    "year": 1992,
+    "category": "解谜",
+    "rating": 9.3,
+    "romFile": "Mario Yoshi.nes",
+    "coverFile": "fc-099.svg",
+    "sourceRom": "mario-yoshi",
+    "sourceRomLabel": "Mario Yoshi",
+    "mapper": 1,
+    "mapperName": "MMC1",
     "mapperSupported": true
   },
   {
@@ -1298,6 +1358,21 @@ export const GAMES = [
     "coverFile": "fc-086.svg",
     "sourceRom": "spider-man",
     "sourceRomLabel": "Spider-Man",
+    "mapper": 4,
+    "mapperName": "MMC3",
+    "mapperSupported": true
+  },
+  {
+    "id": "fc-100",
+    "nameZh": "街头霸王V Turbo",
+    "nameEn": "Street Fighter V Turbo",
+    "year": 1995,
+    "category": "格斗",
+    "rating": 8.9,
+    "romFile": "Street Fighter V Turbo.nes",
+    "coverFile": "fc-100.svg",
+    "sourceRom": "street-fighter-v-turbo",
+    "sourceRomLabel": "Street Fighter V Turbo",
     "mapper": 4,
     "mapperName": "MMC3",
     "mapperSupported": true
